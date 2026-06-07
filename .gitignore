@@ -1,0 +1,23 @@
+# Rust
+target/
+signal-chat/target/
+signal-chat-classic/target/
+**/*.rs.bk
+
+# Capturas de red
+**/*.pcapng
+**/*.pcap
+**/*.pcap.ng
+
+# Artefactos de demo
+quantum_material.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

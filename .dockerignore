@@ -1,0 +1,7 @@
+target/
+signal-chat/target/
+signal-chat-classic/target/
+**/*.pcapng
+**/*.pcap
+quantum_material.json
+.git/

@@ -1,0 +1,49 @@
+services:
+
+  # ── S1: captura completa → descifra todo (X3DH clásico) ───────────────────
+  s1:
+    build: .
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["--scenario", "1"]
+
+  # ── S2a: atacante llega tarde, sin handshake → falla ──────────────────────
+  s2a:
+    build: .
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["--scenario", "2a"]
+
+  # ── S2b: sin PreKeyBundle → X3DH irreconstruible ──────────────────────────
+  s2b:
+    build: .
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["--scenario", "2b"]
+
+  # ── S2c: sin giro asimétrico inicial → forward secrecy parcial ────────────
+  s2c:
+    build: .
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["--scenario", "2c"]
+
+  # ── S2d: giro intermedio ausente → forward secrecy verificada ─────────────
+  s2d:
+    build: .
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["--scenario", "2d"]
+
+  # ── S3: PQXDH — Shor rompe EC pero Kyber resiste ──────────────────────────
+  s3:
+    build: .
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    command: ["--scenario", "3"]
